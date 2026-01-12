@@ -1,0 +1,9 @@
+
+name: ki_lagbe
+description: Ki Lagbe - Complete Price Comparison App
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
